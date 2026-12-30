@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #263445;
+}
+
+.header {
+    background: linear-gradient(135deg, #17365d, #2874a6);
+    color: white;
+    padding: 30px 7%;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #e0eaf5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #687789;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2874a6;
+    margin-top: 12px;
+}
+
+.form-section,
+.applications-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #17365d;
+}
+
+#jobForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5deea;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+textarea {
+    grid-column: span 2;
+    resize: vertical;
+    min-height: 75px;
+}
+
+button {
+    background: #2874a6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #17365d;
+}
+
+#jobForm button {
+    width: fit-content;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e5eaf0;
+    font-size: 14px;
+}
+
+th {
+    background: #edf3f9;
+    color: #17365d;
+}
+
+.action-btn {
+    padding: 7px 10px;
+    margin: 2px;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #d9534f;
+}
+
+@media (max-width: 700px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #jobForm {
+        grid-template-columns: 1fr;
+    }
+
+    textarea {
+        grid-column: span 1;
+    }
+
+    .applications-section {
+        overflow-x: auto;
+    }
+}
